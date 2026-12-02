@@ -1204,4 +1204,17 @@ DESCRIPTION:Apply\n6 Dec 2026 (19 days) | **Threat Intelligence and Threat
 URL:https://apartresearch.com/sprints/threat-intelligence-threat-modelling
  -2026
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Deadline] Twilio Voice AI Hackathon
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261202T150256Z
+UID:ca46538e633318f9-deadline@intern-tracker
+DESCRIPTION:Twilio Voice AI Hackathon\nOrganizer: Twilio\nLocation: Online
+ \nThemes: Machine Learning/AI\, Communication\, Voice skills\nPrize: $30\,
+ 000\nSubmission period: Dec 01\, 2026 - Jan 25\, 2027 (about 2 months left
+ )\nOpen online hackathon on Devpost. Free to enter\, no fee required.\n\nS
+ ource: devpost\nLink: https://twilio.devpost.com/\nRelevance score: 5.0
+URL:https://twilio.devpost.com/
+END:VEVENT
 END:VCALENDAR
