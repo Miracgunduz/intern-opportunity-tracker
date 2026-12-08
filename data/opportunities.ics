@@ -1217,4 +1217,17 @@ DESCRIPTION:Twilio Voice AI Hackathon\nOrganizer: Twilio\nLocation: Online
  ource: devpost\nLink: https://twilio.devpost.com/\nRelevance score: 5.0
 URL:https://twilio.devpost.com/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Deadline] AI OpenBuild
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261208T060609Z
+UID:8de5518ad617c2b7-deadline@intern-tracker
+DESCRIPTION:AI OpenBuild\nOrganizer: AI OpenBuild\nLocation: Online\nTheme
+ s: Beginner Friendly\, Machine Learning/AI\, Open Ended\nPrize: $150\nSubm
+ ission period: Nov 05 - Dec 10\, 2026 (3 days left)\nOpen online hackathon
+  on Devpost. Free to enter\, no fee required.\n\nSource: devpost\nLink: ht
+ tps://ai-openbuild.devpost.com/\nRelevance score: 6.0
+URL:https://ai-openbuild.devpost.com/
+END:VEVENT
 END:VCALENDAR
