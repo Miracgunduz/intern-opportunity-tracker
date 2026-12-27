@@ -1230,4 +1230,17 @@ DESCRIPTION:AI OpenBuild\nOrganizer: AI OpenBuild\nLocation: Online\nTheme
  tps://ai-openbuild.devpost.com/\nRelevance score: 6.0
 URL:https://ai-openbuild.devpost.com/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Deadline] HackOut! 2027
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+DTSTAMP:20261227T220348Z
+UID:335a100f723c0195-deadline@intern-tracker
+DESCRIPTION:HackOut! 2027\nOrganizer: BranchOut!\nLocation: Online\nThemes
+ : Quantum\, Beginner Friendly\, Social Good\nPrize: $3\,000\nSubmission pe
+ riod: Nov 03\, 2026 - Feb 01\, 2027 (about 1 month left)\nOpen online hack
+ athon on Devpost. Free to enter\, no fee required.\n\nSource: devpost\nLin
+ k: https://hackout-branchout.devpost.com/\nRelevance score: 6.0
+URL:https://hackout-branchout.devpost.com/
+END:VEVENT
 END:VCALENDAR
